@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyLibrary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 MyLibrary</h1>
+    <p>Manage your personal book collection.</p>
+  </header>
+
+  <main>
+    <section class="add-book">
+      <h2>Add New Book</h2>
+      <form id="bookForm">
+        <input type="text" id="title" placeholder="Book Title" required />
+        <input type="text" id="author" placeholder="Author" required />
+        <input type="text" id="category" placeholder="Category" required />
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <section class="search-bar">
+      <input type="text" id="search" placeholder="Search by Title or Author" />
+    </section>
+
+    <section class="book-list">
+      <h2>Book Library</h2>
+      <div id="booksContainer"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
